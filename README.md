@@ -78,7 +78,7 @@ Python, pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 | File | What it is |
 |---|---|
 | `Real_Estate_Analysis.ipynb` | The full analysis, from cleaning to findings |
-| `Datasci_project_ppt` | The presentation slides|
+| `DataSci_project.pdf` | The presentation slides|
 
 ## Data credit
 
